@@ -1,0 +1,83 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  background-color: #6f1d1b;
+}
+.msg-container h1 {
+  font-size: 2rem;
+  background-color: #bb9457;
+  padding: 5px;
+  color: #432818;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 1);
+  -webkit-text-stroke: 0.1px black;
+}
+.container {
+  margin-left: 150px;
+  margin-top: 40px;
+  height: 80vh;
+  width: 80vw;
+  /* border: 1px solid black; */
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+}
+.game {
+  height: 95%;
+  width: 55%;
+  /* border: 1px solid black; */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+.box {
+  border-radius: 3%;
+  background-color: #bb9457;
+  font-size: 5.5rem;
+  box-shadow: -2px 2px 10px rgba(0, 0, 0, 1), 2px 2px 10px rgba(0, 0, 0, 1);
+  /* color: #432818; */
+  -webkit-text-stroke: 1px black;
+}
+.reset {
+  margin-top: 10px;
+  /* position: relative;
+  left: 745px;
+  top: 30px; */
+  font-size: 1rem;
+  background-color: #fefae0;
+  padding: 5px;
+  color: #000000;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 2px 2px rgba(0, 0, 0, 1);
+}
+.msg-container p {
+  margin-top: 10px;
+  /* position: relative;
+  left: 690px;
+  top: 40px; */
+  font-size: 2rem;
+  padding: 5px;
+  color: #bb9457;
+  border-radius: 10px;
+  font-weight: 600;
+}
+.msg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.radio-container {
+  accent-color: red;
+  position: relative;
+  left: 430px;
+  top: 30px;
+  color: #bb9457;
+}
+#radiobtn2 {
+  accent-color: purple;
+}
